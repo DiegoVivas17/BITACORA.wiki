@@ -1,5 +1,7 @@
 Bitácora del proyecto
 
+12/02/2021
+
 Corrección y mejora de la propuesta del proyecto:  cada miembro debe centrarse en 2 puntos de la propuesta y mejorarla para ser mas clara
 Avance:    60%
 
